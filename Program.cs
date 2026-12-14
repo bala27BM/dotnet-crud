@@ -2,7 +2,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.OpenApi.Models;
 
 var builder = WebApplication.CreateBuilder(args);
-
+// This is an unwanted change for Git revert practice.
 // Add services to the container
 builder.Services.AddControllers()
     .ConfigureApiBehaviorOptions(options =>
